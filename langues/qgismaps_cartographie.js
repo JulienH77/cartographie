@@ -140,6 +140,10 @@ const translations = {
 				sect28_title: "LA HAUTE-MARNE EN LEGO",
 				sect28_prod: "Cette carte a été produite avec les outils de base de QGIS.",
 				sect28_desc: "J'ai produit cette carte par amusement d'une idée qui m'est passée par la tête.",
+
+				sect29_title: "LANGRES STYLE GTA6",
+				sect29_prod: "Cette carte a été produite avec les outils de base de QGIS.",
+				sect29_desc: "J'ai produit cette carte par amusement d'une idée qui m'est passée par la tête.",
 				
 				v1: "Version 1",
 				v2: "Version 2",
