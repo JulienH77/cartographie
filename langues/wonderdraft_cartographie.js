@@ -18,6 +18,10 @@ const translations = {
 				sect2_prod: "Cette carte a été produite sur Wonderdraft.",
 				sect2_desc: "Je voulais faire une carte de mon département avec un style ancien (ça rend BEAUCOUP mieux en papier).",
 
+				sect3_title: "PLATEAU DE JEU RISK DE LA DDT52",
+				sect3_prod: "Cette carte a été produite sur Wonderdraft.",
+				sect3_desc: "Je voulais faire une carte pour le départ d'un collègue qu'on a collé sur un vrai plateau du jeu de société RISK en fonction de son poste et de nos bureaux et services au travail.",
+				
 				footer: "Réalisé par moi-même – pour mon propre plaisir",
 			},
 
